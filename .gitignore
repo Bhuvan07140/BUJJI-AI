@@ -1,0 +1,67 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Private credentials
+.env
+.env.*
+!.env.example
+*credentials*.json
+*token*.json
+*secret*.json
+client_secret*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Personal information
+data/
+logs/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*
+screenshots/
+recordings/
+browser_profile/
+browser_profiles/
+sessions/
+
+# AI models
+models/
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.safetensors
+*.tflite
+
+# Build artifacts
+build/
+dist/
+*.exe
+*.dll
+*.zip
+installer/output/
+
+# Backups
+backups/
+*backup*.py
+*before_*.py
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Approved portfolio screenshots
+!docs/screenshots/
+!docs/screenshots/*.png
