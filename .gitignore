@@ -65,3 +65,9 @@ desktop.ini
 # Approved portfolio screenshots
 !docs/screenshots/
 !docs/screenshots/*.png
+
+# Private authentication files
+credentials/
+gmail_credentials.json
+gmail_token.json
+*.eml
